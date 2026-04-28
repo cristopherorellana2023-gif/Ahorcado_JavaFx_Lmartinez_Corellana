@@ -1,0 +1,35 @@
+zorro;ANIMALES
+cabra;ANIMALES
+perro;ANIMALES
+gatos;Generando animales...
+zorro;ANIMALES
+cabra;ANIMALES
+perro;ANIMALES
+gatos;Generando animales...
+zorro;ANIMALES
+cabra;ANIMALES
+perro;ANIMALES
+gatos;Generando animales...
+zorro;ANIMALES
+cabra;ANIMALES
+perro;ANIMALES
+gatos;Generando animales...
+zorro;ANIMALES
+cabra;ANIMALES
+perro;ANIMALES
+gatos;Generando animales...
+HOMERO;SIMPSONS
+lisa;SIMPSONS
+ELBARTO;SIMPSONS
+HOMERO;SIMPSONS
+lisa;SIMPSONS
+ELBARTO;SIMPSONS
+HOMERO;SIMPSONS
+lisa;SIMPSONS
+ELBARTO;SIMPSONS
+HOMERO;SIMPSONS
+lisa;SIMPSONS
+ELBARTO;SIMPSONS
+HOMERO;SIMPSONS
+lisa;SIMPSONS
+ELBARTO;SIMPSONS
